@@ -1,0 +1,3 @@
+Round3 full reproduction mode.
+No reduced experiment, no subset-only experiment, and no smaller-scale replacement is allowed for final results.
+The only excluded parts are those explicitly excluded by 完整复现.md: custom dataset transfer, Knot theory, and Anderson localization.

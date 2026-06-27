@@ -1,0 +1,27 @@
+{
+  "created_at": "2026-06-28 02:27:07",
+  "project_dir": "E:\\MyKnowledgeBase\\01_Projects\\Deep_Learning\\KAN",
+  "pykan_dir": "E:\\MyKnowledgeBase\\01_Projects\\Deep_Learning\\KAN\\pykan",
+  "python": "E:\\miniconda3\\envs\\kan\\python.exe",
+  "torch": "2.2.2+cpu",
+  "cuda_available": false,
+  "device": "cpu",
+  "args": {
+    "only": [
+      "all"
+    ],
+    "resume": true,
+    "stop_on_error": false
+  },
+  "modules": [
+    "fig31",
+    "fig23",
+    "special",
+    "feynman",
+    "pde",
+    "continual",
+    "fig41",
+    "fig42"
+  ],
+  "scope": "Round3 full reproduction excluding only custom dataset transfer, Knot theory, and Anderson localization."
+}

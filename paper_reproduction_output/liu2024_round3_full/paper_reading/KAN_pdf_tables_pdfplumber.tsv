@@ -1,0 +1,173 @@
+
+===== PAGE 1 TABLES (3) =====
+
+--- table 1 ---
+	Model	Multi-Layer Perceptron (MLP)	Kolmogorov-Arnold Network (KAN)	
+	Theorem	Universal Approximation Theorem	Kolmogorov-Arnold Representation Theorem	
+	Formula (Shallow)	N(ϵ) f(x)≈∑ a i σ(wi⋅x+b i) i=1	2n+1 n f(x)=∑Φq ∑ ϕ q,p(x p) q=1 p=1	
+	Model (Shallow)	(a) fixed activation functions on nodes learnable weights on edges	(b) learnable activation functions on edges sum operation on nodes	
+	Formula (Deep)	MLP(x)=(W3∘σ 2∘W2∘σ 1∘W1)(x)	KAN(x)=(Φ3∘Φ2∘Φ1)(x)	
+	Model (Deep)	(c) MLP(x) W3 σ nonlinear, 2 fixed W2 σ 1 linear, W1 learnable x	(d) KAN(x) Φ3 nonlinear, Φ2 learnable Φ1 x	
+--- table 2 ---
+	nonlinear, fixed
+	
+	linear, learnable
+--- table 3 ---
+	nonlinear, learnable
+	
+
+===== PAGE 9 TABLES (3) =====
+
+--- table 1 ---
+dlohserht noitalopretni grid=3 grid=5 grid=10 grid=20 grid	train test =50 grid=100 grid=200 grid=500 grid=1000
+--- table 2 ---
+dlohserht noitalopretni grid=3 grid=5 grid=10 grid=20 grid=50 grid	train test =100 grid=200 grid=500 grid=1000
+--- table 3 ---
+G 3 G 2 K K A A N N [ [ 2 2 , , 5 1 , , 1 1 ] ] s s q q r r t t ( ( m m e e a a n n o o f f s s q q u u a a r r e e d d ) ) G 4 KAN [2,1,1] sqrt(median of squared)
+KAN [2,5,1] sqrt(mean of squared) KAN [2,1,1] sqrt(mean of squared) KAN [2,1,1] sqrt(median of squared)
+
+===== PAGE 14 TABLES (5) =====
+
+--- table 1 ---
+()=0(20) N4 N4 KAN (depth 2) MLP (depth 2) MLP (depth 3) MLP (depth 4) MLP (depth 5) Theory (KAN)	
+	MLP (depth 3) MLP (depth 4) MLP (depth 5) Theory (KAN)
+--- table 2 ---
+(, )=exp(sin( )+ ) N4 N2 KAN (depth 2) MLP (depth 2) MLP (depth 3) MLP (depth 4) MLP (depth 5) Theory (KAN)	
+	MLP (depth 3) MLP (depth 4) MLP (depth 5) Theory (KAN)
+--- table 3 ---
+(, )= N4 N2 K M A L N P ( ( d d e e p p t t h h 2 2 ) ) MLP (depth 3) MLP (depth 4) MLP (depth 5) Theory (KAN)	
+	MLP (depth 3) MLP (depth 4) MLP (depth 5) Theory (KAN)
+--- table 4 ---
+100i=1 2 N0.04 KAN (depth 2) MLP (depth 2) N4 M M L L P P ( ( d d e e p p t t h h 3 4 ) ) MLP (depth 5) Theory (KAN)	
+	MLP (depth 3) MLP (depth 4) MLP (depth 5) Theory (KAN)
+--- table 5 ---
+2,3,4)=exp(sin(1+2)+sin(3+ N1 K K A A N N ( ( d d e e p p t t h h 3 2 ) ) MLP (depth 2) MLP (depth 3) N4 M M L L P P ( ( d d e e p p t t h h 4 5 ) ) Theory (KAN)	
+	MLP (depth 3) MLP (depth 4) MLP (depth 5) Theory (KAN)
+
+===== PAGE 15 TABLES (1) =====
+
+--- table 1 ---
+ellipj KAN train KAN test MLP train MLP test	ellipkinc	ellipeinc	jv	yv
+KAN train KAN test MLP train MLP test				
+kv	iv	lpmv_m_0	lpmv_m_1	lpmv_m_2
+sph_harm_m_0_n_1	sph_harm_m_1_n_1	sph_harm_m_0_n_2	sph_harm_m_1_n_2	sph_harm_m_2_n_2
+
+===== PAGE 16 TABLES (2) =====
+
+--- table 1 ---
+Name	scipy.specialAPI	MinimalKANshape testRMSE<10−2	MinimalKANtestRMSE	BestKANshape	BestKANtestRMSE	MLPtestRMSE
+Jacobianellipticfunctions	ellipj(x,y)	[2,2,1]	7.29×10−3	[2,3,2,1,1,1]	1.33×10−4	6.48×10−4
+Incompleteellipticintegralofthefirstkind	ellipkinc(x,y)	[2,2,1,1]	1.00×10−3	[2,2,1,1,1]	1.24×10−4	5.52×10−4
+Incompleteellipticintegralofthesecondkind	ellipeinc(x,y)	[2,2,1,1]	8.36×10−5	[2,2,1,1]	8.26×10−5	3.04×10−4
+Besselfunctionofthefirstkind	jv(x,y)	[2,2,1]	4.93×10−3	[2,3,1,1,1]	1.64×10−3	5.52×10−3
+Besselfunctionofthesecondkind	yv(x,y)	[2,3,1]	1.89×10−3	[2,2,2,1]	1.49×10−5	3.45×10−4
+ModifiedBesselfunctionofthesecondkind	kv(x,y)	[2,1,1]	4.89×10−3	[2,2,1]	2.52×10−5	1.67×10−4
+ModifiedBesselfunctionofthefirstkind	iv(x,y)	[2,4,3,2,1,1]	9.28×10−3	[2,4,3,2,1,1]	9.28×10−3	1.07×10−2
+AssociatedLegendrefunction(m=0)	lpmv(0,x,y)	[2,2,1]	5.25×10−5	[2,2,1]	5.25×10−5	1.74×10−2
+AssociatedLegendrefunction(m=1)	lpmv(1,x,y)	[2,4,1]	6.90×10−4	[2,4,1]	6.90×10−4	1.50×10−3
+AssociatedLegendrefunction(m=2)	lpmv(2,x,y)	[2,2,1]	4.88×10−3	[2,3,2,1]	2.26×10−4	9.43×10−4
+sphericalharmonics(m=0,n=1)	sph_harm(0,1,x,y)	[2,1,1]	2.21×10−7	[2,1,1]	2.21×10−7	1.25×10−6
+sphericalharmonics(m=1,n=1)	sph_harm(1,1,x,y)	[2,2,1]	7.86×10−4	[2,3,2,1]	1.22×10−4	6.70×10−4
+sphericalharmonics(m=0,n=2)	sph_harm(0,2,x,y)	[2,1,1]	1.95×10−7	[2,1,1]	1.95×10−7	2.85×10−6
+sphericalharmonics(m=1,n=2)	sph_harm(1,2,x,y)	[2,2,1]	4.70×10−4	[2,2,1,1]	1.50×10−5	1.84×10−3
+sphericalharmonics(m=2,n=2)	sph_harm(2,2,x,y)	[2,2,1]	1.12×10−3	[2,2,3,2,1]	9.45×10−5	6.21×10−4
+--- table 2 ---
+FeynmanEq.	OriginalFormula 2 √	Dimensionlessformula 2 √	Variables	Human-constructed KANshape	Pruned KANshape (smallestshape thatachieves RMSE<10−2)	Pruned KANshape (lowestloss)	Human-constructed KANloss (lowesttestRMSE)	Pruned KANloss (lowesttestRMSE)	Unpruned KANloss (lowesttestRMSE)	MLP loss (lowesttestRMSE)
+I.6.2	exp(−2θσ2) / 2πσ2 2 √	exp(−2θσ2) / 2πσ2 2 √	θ,σ	[2,2,1,1]	[2,2,1]	[2,2,1,1]	7.66×10−5	2.86×10−5	4.60×10−5	1.45×10−4
+I.6.2b	exp(−(θ− 2σ θ 21))/ 2πσ2	exp(−(θ− 2σ θ 21))/ 2πσ2	θ,θ1,σ	[3,2,2,1,1]	[3,4,1]	[3,2,2,1,1]	1.22×10−3	4.45×10−4	1.25×10−3	7.40×10−4
+I.9.18	(x2−x1)2+(Gy2 m−1ym 1)22+(z2−z1)2	(b−1)2+(c−ad)2+(e−f)2	a,b,c,d,e,f	[6,4,2,1,1]	[6,4,1,1]	[6,4,1,1]	1.48×10−3	8.62×10−3	6.56×10−3	1.59×10−3
+I.12.11	q(Ef+Bvsinθ)	1+asinθ	a,θ	[2,2,2,1]	[2,2,1]	[2,2,1]	2.07×10−3	1.39×10−3	9.13×10−4	6.71×10−4
+I.13.12	Gm1m2(r1 −r1 ) 2 1	a(1b−1)	a,b	[2,2,1]	[2,2,1]	[2,2,1]	7.22×10−3	4.81×10−3	2.72×10−3	1.42×10−3
+I.15.3x	√x−ut	√1−a	a,b	[2,2,1,1]	[2,1,1]	[2,2,1,1,1]	7.35×10−3	1.58×10−3	1.14×10−3	8.54×10−4
+I.16.6	1−(uc)2 u+uvv	1−b2 a+b	a,b	[2,2,2,2,2,1]	[2,2,1]	[2,2,1]	1.06×10−3	1.19×10−3	1.53×10−3	6.20×10−4
+I.18.4	1+c2 m1mr11 ++mm22r2	1+ab 11++aab	a,b	[2,2,2,1,1]	[2,2,1]	[2,2,1]	3.92×10−4	1.50×10−4	1.32×10−3	3.68×10−4
+I.26.2	arcsin(nsinθ2)	arcsin(nsinθ2)	n,θ2	[2,2,2,1,1]	[2,2,1]	[2,2,2,1,1]	1.22×10−1	7.90×10−4	8.63×10−4	1.24×10−3
+I.27.6	1+ 1n	1+1ab	a,b	[2,2,1,1]	[2,1,1]	[2,1,1]	2.22×10−4	1.94×10−4	2.14×10−4	2.46×10−4
+I.29.16 I.30.3	(cid:112)x21+x22− d 2 1 x1x d2 2cos(θ1−θ2) I sin2(n2θ)	(cid:112)1+a2−2acos(θ1−θ2) sin2(n2θ)	a,θ1,θ2 n,θ	[3,2,2,3,2,1,1] [2,3,2,2,1,1]	[3,2,2,1] [2,4,3,1]	[3,2,3,1] [2,3,2,3,1,1]	2.36×10−1 3.85×10−1	3.99×10−3 1.03×10−3	3.20×10−3 1.11×10−2	4.64×10−3 1.50×10−2
+I.30.5	∗,0sin2(θ2) arcsin(nλ √d)	sin2(θ2) arcsin (na) √	a,n	[2,1,1]	[2,1,1]	[2,1,1,1,1,1]	2.23×10−4	3.49×10−5	6.92×10−5	9.45×10−5
+I.37.4	I∗=I1+I2+2 I1I2cosδ	1+a+2 acosδ	a,δ	[2,3,2,1]	[2,2,1]	[2,2,1]	7.57×10−5	4.91×10−6	3.41×10−4	5.67×10−4
+I.40.1	n0exp(−m g x) kb T	n0e−a	n0,a	[2,1,1]	[2,2,1]	[2,2,1,1,1,2,1]	3.45×10−3	5.01×10−4	3.12×10−4	3.99×10−4
+I.44.4	nkbTln(VV21 )	nlna	n,a	[2,2,1]	[2,2,1]	[2,2,1]	2.30×10−5	2.43×10−5	1.10×10−4	3.99×10−4
+I.50.26	x1(cos(ωt)+αcos2(wt))	cosa+αcos2a	a,α	[2,2,3,1]	[2,3,1]	[2,3,2,1]	1.52×10−4	5.82×10−4	4.90×10−4	1.53×10−3
+II.2.42	k(T2− T1)A d pz(cid:112)	(a−1)b √	a,b	[2,2,1]	[2,2,1]	[2,2,2,1]	8.54×10−4	7.22×10−4	1.22×10−3	1.81×10−4
+II.6.15a	4π3ϵrd5 x2+y2	41πc a2+b2	a,b,c	[3,2,2,2,1]	[3,2,1,1]	[3,2,1,1]	2.61×10−3	3.28×10−3	1.35×10−3	5.92×10−4
+II.11.7	n0(1+pdE kb fT cosθ)	n0(1+acosθ)	n0,a,θ	[3,3,3,2,2,1]	[3,3,1,1]	[3,3,1,1]	7.10×10−3	8.52×10−3	5.03×10−3	5.92×10−4
+II.11.27	nαnαϵEf	nαnα	n,α	[2,2,1,2,1]	[2,1,1]	[2,2,1]	2.67×10−5	4.40×10−5	1.43×10−5	7.18×10−5
+II.35.18	1−3 µmBn0 µmB	1−3 exp(a)+ne0xp(−a)	n0,a	[2,1,1]	[2,1,1]	[2,1,1,1]	4.13×10−4	1.58×10−4	7.71×10−5	7.92×10−5
+II.36.38	exp( µ k k m b b T T B ) + +ex µ ϵc p m2 ( k α − b M T kbT)	a+αb	a,α,b	[3,3,1]	[3,2,1]	[3,2,1]	2.85×10−3	1.15×10−3	3.03×10−3	2.15×10−3
+II.38.3 III.9.52	YdAx pdEfsin2((ω−ω0)t/ 2) 2	ab asin 2 ( b−2c) b − c	a,b a,b,c	[2,1,1] [3,2,3,1,1]	[2,1,1] [3,3,2,1]	[2,2,1,1,1] [3,3,2,1,1,1]	1.47×10−4 4.43×10−2	8.78×10−5 3.90×10−3	6.43×10−4 2.11×10−2	5.26×10−4 9.07×10−4
+III.10.19	µm h (cid:113)B ( x2 (ω + −ω B 0 y ) 2 t/ + 2) Bz2	√ (2)2 1+a2+b2	a,b	[2,1,1]	[2,1,1]	[2,1,2,1]	2.54×10−3	1.18×10−3	8.16×10−4	1.67×10−4
+III.17.37	β(1+αcosθ)	β(1+αcosθ)	α,β,θ	[3,3,3,2,2,1]	[3,3,1]	[3,3,1]	1.10×10−3	5.03×10−4	4.12×10−4	6.80×10−4
+
+===== PAGE 18 TABLES (4) =====
+
+--- table 1 ---
+101 KAN [2,10,1] MLP [2,10,1] MLP [2,100,100,100,1] 100 KAN [2,10,1] MLP [2,10,1] MLP [2,100,100,100,1] 102 KAN [2,5,1] K K A A N N [ [ 2 2 , , 7 1 , 0 1 , ] 1] 100 KAN [2,5,1] KAN [2,7,1] KAN [2,10,1] 102 103 derauqs 101 derauqs 103 derauqs MLP (depth 2) M M L L P P ( ( d d e e p p t t h h 3 4 ) ) 101 MLP (depth 5) derauqs MLP (depth 2) MLP (depth 3) MLP (depth 4) MLP (depth 5) N4 N4 104 rorre 102 rorre 104 rorre 102 rorre 105 2L 103 1H 105 2L 103 1H 106 104 106 104 107 107 0 50 100 150 200 250 0 50 100 150 200 250 101 102 103 104 105 101 102 103 104 105 step step Number of parameters Number of parameters	KAN [2,5,1] KAN [2,7,1] KAN [2,10,1] MLP (depth 2) MLP (depth 3) MLP (depth 4) MLP (depth 5) N4	KAN [2,5,1] KAN [2,7,1] KAN [2,10,1] MLP (depth 2) MLP (depth 3) MLP (depth 4) MLP (depth 5) N4
+--- table 2 ---
+KAN [2,10,1] MLP [2,10,1] MLP [2,100,100,100,1]	KAN [2,10,1] MLP [2,10,1] MLP [2,100,100,100,1]
+--- table 3 ---
+KAN [2,10,1] MLP [2,10,1] MLP [2,100,100,100,1]	KAN [2,10,1] MLP [2,10,1] MLP [2,100,100,100,1]
+--- table 4 ---
+KAN [2,5,1] KAN [2,7,1] KAN [2,10,1] MLP (depth 2) MLP (depth 3) MLP (depth 4) MLP (depth 5) N4	KAN [2,5,1] KAN [2,7,1] KAN [2,10,1] MLP (depth 2) MLP (depth 3) MLP (depth 4) MLP (depth 5) N4
+
+===== PAGE 19 TABLES (1) =====
+
+--- table 1 ---
+				
+				
+				
+
+===== PAGE 23 TABLES (1) =====
+
+--- table 1 ---
+Method	Architecture	ParameterCount	Accuracy
+Deepmind’sMLP	4layer,width-300	3×105	78.0%
+KANs	2layer,[17,1,14](G=3,k =3)	2×102	81.6%
+
+===== PAGE 24 TABLES (1) =====
+
+--- table 1 ---
+Id	Formula	Discoveredby	test acc	r2with Signature	r2withDM formula
+A	λµr (µ2 r+µ2 i)	Human(DM)	83.1%	0.946	1
+B	−0.02sin(4.98µ +0.85)+0.08|4.02µ +6.28|−0.52− i r 0.04e−0.88(1−0.45λ)2	[3,1]KAN	62.6%	0.837	0.897
+C	0.17tan(−1.51+0.1e−1.43(1−0.4µi)2+0.09e−0.06(1−0.21λ)2 + 1.32e−3.18(1−0.43µr)2)	[3,1,1]KAN	71.9%	0.871	0.934
+D	−0.09+1.04exp(−9.59(−0.62sin(0.61µ +7.26))− r 0.32tan(0.03λ−6.59)+1−0.11e−1.77(0.31−µi)2)2 − 1.09e−7.6(0.65(1−0.01λ)3 + 0.27atan(0.53µ − 0.6) + i 0.09+exp(−2.58(1−0.36µ )2)) r	[3,2,1]KAN	84.0%	0.947	0.997
+E	4.76λµr 3.09µi+6.05µ2 r+3.54µ2 i	[3,2,1]KAN +Padeapprox	82.8%	0.946	0.997
+F	2.94−2.92(1−0.10µr)2 0.32(0.18−µr)2+5.36(1−0.04λ)2+0.50	[3,1]KAN/[3,1]KAN	77.8%	0.925	0.977
+
+===== PAGE 28 TABLES (1) =====
+
+--- table 1 ---
+System	Origin	MobilityEdgeFormula	Accuracy
+GAAM	Theory	αE+2λ−2=0	99.2%
+	KANauto	(cid:24)1.5 (cid:24) 2E (cid:24)(cid:24) 2+21.06αE+(cid:24)0.6 (cid:24) 6 (cid:24) E+(cid:24)3.5 (cid:24) 5α (cid:24)(cid:24) 2+(cid:24)0.9 (cid:24) 1 (cid:24) α+45.13λ−54.45=0	99.0%
+MAAM	Theory	E+exp(p)−λcoshp=0	98.6%
+	KANauto	13.99sin(0.28sin(0.87λ+2.22)−0.84arctan(0.58E−0.26)+0.85arctan(0.94p+ 0.13)−8.14)−16.74+43.08exp(−0.93(0.06(0.13−p)2−0.27tanh(0.65E+0.25)+ 0.63arctan(0.54λ−0.62)+1)2)=0	97.1%
+	KANman(step2)+auto	4.19(0.28sin(0.97λ+2.17)−0.77arctan(0.83E−0.19)+arctan(0.97p+0.15)− 0.35)2−28.93+39.27exp(−0.6(0.28cosh2(0.49p−0.16)−0.34arctan(0.65E+ 0.51)+0.83arctan(0.54λ−0.62)+1)2)=0	97.7%
+	KANman(step3)+auto	−4.63E − 10.25(−0.94sin(0.97λ − 6.81) + tanh(0.8p − 0.45) + 0.09)2 + 11.78sin(0.76p−1.41)+22.49arctan(1.08λ−1.32)+31.72=0	97.7%
+	KANman(step4A)	6.92E−6.23(−0.92λ−1)2+2572.45(−0.05λ+0.95cosh(0.11p+0.4)−1)2− 12.96cosh2(0.53p+0.16)+19.89=0	96.6%
+	KANman(step4B)	7.25E−8.81(−0.83λ−1)2−4.08(−p−0.04)2+12.71(−0.71λ+(0.3p+1)2− 0.86)2+10.29=0	95.4%
+
+===== PAGE 42 TABLES (1) =====
+
+--- table 1 ---
+Functionality	Descriptions
+model.train(dataset)	trainingmodelondataset
+model.plot()	plotting
+model.prune()	pruning
+model.fix_symbolic(l,i,j,fun)	fixtheactivationfunctionϕ l,i,j tobethesymbolicfunctionfun
+model.suggest_symbolic(l,i,j)	suggestsymbolicfunctionsthatmatch thenumericalvalueofϕ l,i,j
+model.auto_symbolic()	usetop1symbolicsuggestionsfromsuggest_symbolic toreplaceallactivationfunctions
+model.symbolic_formula()	returnthesymbolicformula
+
+===== PAGE 46 TABLES (1) =====
+
+--- table 1 ---
+I.6.2 KAN train KAN test ReLU MLP train ReLU MLP test Tanh MLP train Tanh MLP test SiLU MLP train SiLU MLP test		I.6.2b	I.9.18	I.12.11
+	KAN train KAN test ReLU MLP train ReLU MLP test Tanh MLP train Tanh MLP test SiLU MLP train SiLU MLP test			
+I.13.12		I.15.3x	I.16.6	I.18.4
+I.26.2		I.27.6	I.29.16	I.30.3
+I.30.5		I.37.4	I.40.1	I.44.4
+I.50.26		II.2.42	II.6.15a	II.11.7
+II.11.27		II.35.18	II.36.38	II.38.3
+III.9.52		III.10.19	III.17.37 1	01 102III.17.13037 104 number of parameters
