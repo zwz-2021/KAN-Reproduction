@@ -1,0 +1,11 @@
+experiment,function,formula,model,config,params,train_rmse,test_rmse,seconds,seed
+toy_function_fitting,exp_sin_y2,exp(sin(pi*x)+y^2),KAN,"KAN width=[2, 1, 1] grid=3",36,0.6172559261322021,0.7717109322547913,1.8238505999999997,0
+toy_function_fitting,exp_sin_y2,exp(sin(pi*x)+y^2),KAN,"KAN width=[2, 1, 1] grid=10",57,0.4673180878162384,1.0962716341018677,1.5771069999999998,0
+toy_function_fitting,exp_sin_y2,exp(sin(pi*x)+y^2),KAN,"KAN width=[2, 5, 1] grid=5",210,0.0029580951668322086,0.010554078966379166,2.1310756,0
+toy_function_fitting,exp_sin_y2,exp(sin(pi*x)+y^2),MLP,"MLP width=[2, 16, 1]",65,0.1122172474861145,0.15653268992900848,0.44288990000000084,0
+toy_function_fitting,exp_sin_y2,exp(sin(pi*x)+y^2),MLP,"MLP width=[2, 64, 64, 1]",4417,0.015086053870618343,0.030037803575396538,0.7311312999999995,0
+toy_function_fitting,xy,x*y,KAN,"KAN width=[2, 2, 1] grid=3",72,0.001820561126805842,0.0030143042095005512,1.726216299999999,0
+toy_function_fitting,xy,x*y,KAN,"KAN width=[2, 2, 1] grid=10",114,0.0034022286999970675,0.007134521845728159,1.9181557999999992,0
+toy_function_fitting,xy,x*y,KAN,"KAN width=[2, 5, 1] grid=5",210,0.0006531511317007244,0.0009050770313479006,2.017935699999999,0
+toy_function_fitting,xy,x*y,MLP,"MLP width=[2, 16, 1]",65,0.002663107356056571,0.0034072408452630043,0.4159600000000001,0
+toy_function_fitting,xy,x*y,MLP,"MLP width=[2, 64, 64, 1]",4417,0.0003343367134220898,0.0004763805482070893,0.7334786999999992,0

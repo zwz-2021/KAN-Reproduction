@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "device": "cpu",
+  "params": 36,
+  "forward_shape": [
+    5,
+    1
+  ],
+  "steps": 5,
+  "runtime_seconds": 0.6481827,
+  "initial_train_rmse": 0.585608720779419,
+  "final_train_rmse": 0.5095692276954651,
+  "initial_test_rmse": 0.7402819991111755,
+  "final_test_rmse": 0.7692031860351562,
+  "unit_workload": "5 LBFGS steps on 64 train / 64 test samples with KAN [2,1,1], grid=3"
+}

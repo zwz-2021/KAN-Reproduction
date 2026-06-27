@@ -1,0 +1,95 @@
+{
+  "toy_kan_vs_mlp": {
+    "paper_reference": "Figure 3.1 / Section 3.1",
+    "csv": "E:\\MyKnowledgeBase\\01_Projects\\Deep_Learning\\KAN\\paper_reproduction_output\\liu2024\\run_outputs\\outputs\\toy_results.csv",
+    "figure": "E:\\MyKnowledgeBase\\01_Projects\\Deep_Learning\\KAN\\paper_reproduction_output\\liu2024\\run_outputs\\outputs\\figures\\toy_pareto_frontier.png",
+    "rows": 10,
+    "best_by_function": [
+      {
+        "function": "exp_sin_y2",
+        "model": "KAN",
+        "config": "KAN width=[2, 5, 1] grid=5",
+        "params": 210,
+        "test_rmse": 0.010554078966379166
+      },
+      {
+        "function": "xy",
+        "model": "MLP",
+        "config": "MLP width=[2, 64, 64, 1]",
+        "params": 4417,
+        "test_rmse": 0.0004763805482070893
+      }
+    ],
+    "status": "completed",
+    "wall_time_seconds": 13.9247854
+  },
+  "grid_extension": {
+    "paper_reference": "Figure 2.3 / Section 2.4",
+    "csv": "E:\\MyKnowledgeBase\\01_Projects\\Deep_Learning\\KAN\\paper_reproduction_output\\liu2024\\run_outputs\\outputs\\grid_extension_results.csv",
+    "figures": [
+      "E:\\MyKnowledgeBase\\01_Projects\\Deep_Learning\\KAN\\paper_reproduction_output\\liu2024\\run_outputs\\outputs\\figures\\grid_extension_loss_curve.png",
+      "E:\\MyKnowledgeBase\\01_Projects\\Deep_Learning\\KAN\\paper_reproduction_output\\liu2024\\run_outputs\\outputs\\figures\\grid_extension_summary.png"
+    ],
+    "best_grid_row": {
+      "grid": 20,
+      "params": 87,
+      "train_rmse": 0.32389113306999207,
+      "test_rmse": 0.5239958167076111,
+      "seconds": 2.167531699999998,
+      "steps": 20
+    },
+    "rows": 5,
+    "status": "completed",
+    "wall_time_seconds": 11.576345700000001
+  },
+  "interpretability": {
+    "paper_reference": "Section 2.5 / Figure 2.4",
+    "csv": "E:\\MyKnowledgeBase\\01_Projects\\Deep_Learning\\KAN\\paper_reproduction_output\\liu2024\\run_outputs\\outputs\\interpretability_results.csv",
+    "figures": [
+      "E:\\MyKnowledgeBase\\01_Projects\\Deep_Learning\\KAN\\paper_reproduction_output\\liu2024\\run_outputs\\outputs\\figures\\interpretability_trained_kan.png",
+      "E:\\MyKnowledgeBase\\01_Projects\\Deep_Learning\\KAN\\paper_reproduction_output\\liu2024\\run_outputs\\outputs\\figures\\interpretability_pruned_kan.png"
+    ],
+    "stages": [
+      {
+        "stage": "sparse_trained",
+        "params": 210,
+        "train_rmse": 0.13098879158496857,
+        "test_rmse": 0.13632255792617798,
+        "seconds": 3.0218348000000006
+      },
+      {
+        "stage": "pruned_refit",
+        "params": 84,
+        "train_rmse": 0.004947524983435869,
+        "test_rmse": 0.005689325742423534,
+        "seconds": 3.5665751000000014
+      }
+    ],
+    "symbolic_status": "completed",
+    "symbolic_formula": "1.00000188203735*exp(0.999999052570822*(-x_2 - 2.08902965733711e-8)**2 + 0.999999382169356*sin(3.14159202575684*x_1 + 1.5625960259058e-7)) + 1.21953681214819e-6*cos(2.53006529808044*x_1 + 7.78780078887939) - 2.27071720449584e-6",
+    "symbolic_error": null,
+    "symbolic_seconds": 3.2787276999999975,
+    "status": "completed",
+    "wall_time_seconds": 11.4281309
+  },
+  "continual_learning": {
+    "paper_reference": "Figure 3.4 / Section 3.5",
+    "csv": "E:\\MyKnowledgeBase\\01_Projects\\Deep_Learning\\KAN\\paper_reproduction_output\\liu2024\\run_outputs\\outputs\\continual_learning_results.csv",
+    "figure": "E:\\MyKnowledgeBase\\01_Projects\\Deep_Learning\\KAN\\paper_reproduction_output\\liu2024\\run_outputs\\outputs\\figures\\continual_learning_predictions.png",
+    "final_phase": [
+      {
+        "model": "KAN",
+        "global_rmse": 0.11483456194400787,
+        "params": 290
+      },
+      {
+        "model": "MLP",
+        "global_rmse": 9.065457344055176,
+        "params": 4353
+      }
+    ],
+    "rows": 10,
+    "status": "completed",
+    "wall_time_seconds": 5.818315299999995
+  }
+}

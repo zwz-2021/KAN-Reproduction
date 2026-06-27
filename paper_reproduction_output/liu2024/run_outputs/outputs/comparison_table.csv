@@ -1,0 +1,9 @@
+metric,dataset,paper_value,reproduced_value,verdict
+KAN parameter efficiency,exp_sin_y2,"KANs better Pareto frontier","KAN 210 params RMSE 0.010554 vs MLP 4417 params RMSE 0.030038",Match
+KAN vs MLP multiplication,xy,"KAN favorable scaling","KAN 210 params RMSE 0.000905 vs MLP 4417 params RMSE 0.000476",Deviation/partial support
+Grid extension,exp_sin_y2,"loss drops after refinement; test optimum","train RMSE 0.696437 to 0.258525; best test RMSE at G=20",Qualitative match
+Pruning and symbolic recovery,exp_sin_y2,"recover exp(y^2+sin(pi*x))","params 210 to 84; symbolic formula recovers exp(y^2+sin(pi*x))",Match
+Continual learning,5 Gaussian peaks,"KAN avoids severe forgetting","final global RMSE KAN 0.114835 vs MLP 9.065457",Match
+PDE numeric,Poisson PDE,"KAN 1e-7 vs MLP 1e-5 MSE","not run",Not comparable
+Special functions,scipy special functions,"Table 1 RMSE values","not run",Not comparable
+Feynman,Feynman_no_units,"Table 2 RMSE values","not run",Not comparable

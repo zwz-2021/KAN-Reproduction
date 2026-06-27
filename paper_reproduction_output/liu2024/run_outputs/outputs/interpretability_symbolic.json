@@ -1,0 +1,28 @@
+{
+  "paper_reference": "Section 2.5 / Figure 2.4",
+  "csv": "E:\\MyKnowledgeBase\\01_Projects\\Deep_Learning\\KAN\\paper_reproduction_output\\liu2024\\run_outputs\\outputs\\interpretability_results.csv",
+  "figures": [
+    "E:\\MyKnowledgeBase\\01_Projects\\Deep_Learning\\KAN\\paper_reproduction_output\\liu2024\\run_outputs\\outputs\\figures\\interpretability_trained_kan.png",
+    "E:\\MyKnowledgeBase\\01_Projects\\Deep_Learning\\KAN\\paper_reproduction_output\\liu2024\\run_outputs\\outputs\\figures\\interpretability_pruned_kan.png"
+  ],
+  "stages": [
+    {
+      "stage": "sparse_trained",
+      "params": 210,
+      "train_rmse": 0.13098879158496857,
+      "test_rmse": 0.13632255792617798,
+      "seconds": 3.0218348000000006
+    },
+    {
+      "stage": "pruned_refit",
+      "params": 84,
+      "train_rmse": 0.004947524983435869,
+      "test_rmse": 0.005689325742423534,
+      "seconds": 3.5665751000000014
+    }
+  ],
+  "symbolic_status": "completed",
+  "symbolic_formula": "1.00000188203735*exp(0.999999052570822*(-x_2 - 2.08902965733711e-8)**2 + 0.999999382169356*sin(3.14159202575684*x_1 + 1.5625960259058e-7)) + 1.21953681214819e-6*cos(2.53006529808044*x_1 + 7.78780078887939) - 2.27071720449584e-6",
+  "symbolic_error": null,
+  "symbolic_seconds": 3.2787276999999975
+}
