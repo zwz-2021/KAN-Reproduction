@@ -1,0 +1,122 @@
+{
+  "generated_at": "2026-06-27 19:35:41",
+  "environment": {
+    "python": "3.9.7 (default, Sep 16 2021, 16:59:28) [MSC v.1916 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "torch": "2.2.2+cpu",
+    "cuda_available": false,
+    "pykan_path": "E:\\MyKnowledgeBase\\01_Projects\\Deep_Learning\\KAN\\pykan"
+  },
+  "config": {
+    "seeds": [
+      0
+    ],
+    "unsupervised_seeds": [
+      0,
+      2024
+    ],
+    "cpu_safe_mode": true,
+    "toy_steps": 25,
+    "special_steps": 25,
+    "feynman_steps": 25,
+    "grid_steps_per_grid": 40,
+    "pde_steps": 120,
+    "unsup_steps": 160
+  },
+  "experiment_summaries": [
+    {
+      "name": "special_functions",
+      "status": "completed",
+      "seconds": 33.534465074539185,
+      "error": ""
+    },
+    {
+      "name": "feynman_subset",
+      "status": "completed",
+      "seconds": 34.087106466293335,
+      "error": ""
+    },
+    {
+      "name": "pde_poisson",
+      "status": "completed",
+      "seconds": 3.5377867221832275,
+      "error": ""
+    },
+    {
+      "name": "unsupervised_toy",
+      "status": "completed",
+      "seconds": 12.528085947036743,
+      "error": ""
+    },
+    {
+      "name": "toy_extended",
+      "status": "completed",
+      "seconds": 45.30276322364807,
+      "error": ""
+    },
+    {
+      "name": "grid_extension_long",
+      "status": "completed",
+      "seconds": 29.90082287788391,
+      "error": ""
+    }
+  ],
+  "comparison": [
+    {
+      "experiment": "Extended toy fitting",
+      "paper_claim": "Figure 3.1 toy Pareto",
+      "round1_status": "Round 1 had 2 scaled toy functions",
+      "round2_result": "model=MLP; config=mlp_64_64; params=4417; test_rmse=0.0003892716194968",
+      "verdict": "expanded subset"
+    },
+    {
+      "experiment": "Long grid extension",
+      "paper_claim": "Grid extension",
+      "round1_status": "Round 1 had 20 steps/grid",
+      "round2_result": "params=87; test_rmse=0.5880388021469116; grid=20",
+      "verdict": "improved CPU-safe"
+    },
+    {
+      "experiment": "Special functions",
+      "paper_claim": "Table special functions subset",
+      "round1_status": "Not comparable",
+      "round2_result": "model=KAN; config=kan_1_grid5; params=42; test_rmse=0.0002206069621024; grid=5.0",
+      "verdict": "subset comparable"
+    },
+    {
+      "experiment": "Feynman subset",
+      "paper_claim": "Feynman_no_units subset",
+      "round1_status": "Not comparable",
+      "round2_result": "model=MLP; variant=mlp; config=mlp_32_32; params=1185; test_rmse=0.0004189384635537",
+      "verdict": "subset comparable"
+    },
+    {
+      "experiment": "Poisson PDE",
+      "paper_claim": "Simplified Poisson PDE",
+      "round1_status": "Not comparable",
+      "round2_result": "model=KAN; config=kan_3_grid5; params=126; l2_mse=0.1430155336856842; h1_mse=3.0866706371307373; grid=5.0",
+      "verdict": "simplified reproduced"
+    },
+    {
+      "experiment": "Unsupervised toy",
+      "paper_claim": "Section 4.2 relation discovery",
+      "round1_status": "Not comparable",
+      "round2_result": "model=KAN; config=kan_6_3_1_grid5; params=294; test_acc=0.7838541865348816; grid=5.0",
+      "verdict": "simplified reproduced"
+    },
+    {
+      "experiment": "Knot theory",
+      "paper_claim": "Knot application",
+      "round1_status": "Not comparable",
+      "round2_result": "not run; see not_run document",
+      "verdict": "not_run documented"
+    },
+    {
+      "experiment": "Anderson localization",
+      "paper_claim": "Physics application",
+      "round1_status": "Not comparable",
+      "round2_result": "not run; see not_run document",
+      "verdict": "not_run documented"
+    }
+  ]
+}

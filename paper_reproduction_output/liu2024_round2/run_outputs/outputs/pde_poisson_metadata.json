@@ -1,0 +1,15 @@
+{
+  "pde": "-Delta u = 2*pi^2*sin(pi*x)*sin(pi*y), u=0 on boundary",
+  "true_solution": "u=sin(pi*x)*sin(pi*y)",
+  "cpu_safe": true,
+  "paper_scale": {
+    "n_i": 10000,
+    "n_b": 800,
+    "steps": 1000
+  },
+  "round2_scale": {
+    "n_i": 128,
+    "n_b": 64,
+    "steps": 120
+  }
+}

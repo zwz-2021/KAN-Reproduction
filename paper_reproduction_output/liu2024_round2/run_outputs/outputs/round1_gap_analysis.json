@@ -1,0 +1,47 @@
+{
+  "round1_dir": "E:\\MyKnowledgeBase\\01_Projects\\Deep_Learning\\KAN\\reproduction\\paper_reproduction_output\\liu2024",
+  "round1_report_exists": true,
+  "round1_comparison_exists": true,
+  "gaps": [
+    {
+      "paper_claim": "Figure 3.1 toy function fitting and KAN/MLP Pareto",
+      "round1_status": "Only 2 toy functions with small scaled sweep",
+      "round2_action": "Expanded to 5 CPU-safe toy functions with at least 3 KAN and 2 MLP configs each"
+    },
+    {
+      "paper_claim": "Grid extension with longer refinement schedule",
+      "round1_status": "G=3,5,10,20,50 with 20 steps/grid",
+      "round2_action": "Run G=3,5,10,20,50,100 with 40 steps/grid and full curves"
+    },
+    {
+      "paper_claim": "Special functions table",
+      "round1_status": "Not run",
+      "round2_action": "Run 3 representative scipy/torch special functions"
+    },
+    {
+      "paper_claim": "Feynman_no_units table",
+      "round1_status": "Not run",
+      "round2_action": "Run 3 verified equations from pykan feynman helper with KAN, pruned KAN, MLP"
+    },
+    {
+      "paper_claim": "Poisson PDE KAN vs MLP",
+      "round1_status": "Not run",
+      "round2_action": "Run simplified 2D Poisson PINN with KAN and MLP"
+    },
+    {
+      "paper_claim": "Unsupervised relation discovery toy",
+      "round1_status": "Not run",
+      "round2_action": "Run positive/corrupted-negative 6D relation toy with 2 seeds"
+    },
+    {
+      "paper_claim": "Knot theory supervised/unsupervised examples",
+      "round1_status": "Not run",
+      "round2_action": "Document not_run because local pykan examples require missing knot_data.csv"
+    },
+    {
+      "paper_claim": "Anderson localization / GAAM / MAAM physics data",
+      "round1_status": "Not run",
+      "round2_action": "Document not_run because no local official data or minimal script was detected"
+    }
+  ]
+}

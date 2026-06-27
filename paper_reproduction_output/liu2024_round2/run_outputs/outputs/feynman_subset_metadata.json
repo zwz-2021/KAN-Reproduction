@@ -1,0 +1,65 @@
+{
+  "selected_equations": [
+    {
+      "name": "I_12_1",
+      "equation_id": "I.12.1",
+      "paper_hint": "mu*Nn product",
+      "n_var": 2,
+      "formula": "N_n*mu",
+      "formula_source": "verified_pykan_feynman_helper",
+      "domain": "[-1, 1]",
+      "ranges": [
+        -1,
+        1
+      ]
+    },
+    {
+      "name": "I_14_4",
+      "equation_id": "I.14.4",
+      "paper_hint": "0.5*ks*x^2 spring energy",
+      "n_var": 2,
+      "formula": "0.5*k_s*x**2",
+      "formula_source": "verified_pykan_feynman_helper",
+      "domain": "[[0, 1], [-1, 1]]",
+      "ranges": [
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "I_13_4",
+      "equation_id": "I.13.4",
+      "paper_hint": "0.5*m*(v^2+u^2+w^2) kinetic energy",
+      "n_var": 4,
+      "formula": "0.5*m*(u**2 + v**2 + w**2)",
+      "formula_source": "verified_pykan_feynman_helper",
+      "domain": "[[-1, 1], [-1, 1], [-1, 1], [-1, 1]]",
+      "ranges": [
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          1
+        ]
+      ]
+    }
+  ],
+  "note": "Uses verified local pykan feynman helper equations, not the full paper Table 3 sweep.",
+  "cpu_safe_steps": 25
+}

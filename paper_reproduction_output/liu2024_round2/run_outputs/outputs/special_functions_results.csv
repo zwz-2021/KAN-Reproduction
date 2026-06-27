@@ -1,0 +1,13 @@
+experiment,function,formula,formula_source,n_var,model,config,width,grid,k,steps,optimizer,seed,params,train_rmse,test_rmse,seconds,status,error
+special_functions,bessel_j0,J0(20*x),scipy_special_subset,1,KAN,kan_1_grid5,"[1, 1, 1]",5,3,25,LBFGS,0,28,0.09679607301950455,0.10049492120742798,4.7998387813568115,completed,
+special_functions,bessel_j0,J0(20*x),scipy_special_subset,1,KAN,kan_2_grid5,"[1, 2, 1]",5,3,25,LBFGS,0,56,0.023757755756378174,0.024238158017396927,4.259872674942017,completed,
+special_functions,bessel_j0,J0(20*x),scipy_special_subset,1,MLP,mlp_16,"[1, 16, 1]",,,25,LBFGS,0,49,0.12056901305913925,0.12430181354284286,1.2765607833862305,completed,
+special_functions,bessel_j0,J0(20*x),scipy_special_subset,1,MLP,mlp_64_64,"[1, 64, 64, 1]",,,25,LBFGS,0,4353,0.09713868051767349,0.10057993978261948,1.8463490009307861,completed,
+special_functions,legendre_p3,P3(x)=0.5*(5*x^3-3*x),scipy_special_subset,1,KAN,kan_1_grid5,"[1, 1, 1]",5,3,25,LBFGS,0,28,0.0015242857625707984,0.0015874571399763227,3.8430864810943604,completed,
+special_functions,legendre_p3,P3(x)=0.5*(5*x^3-3*x),scipy_special_subset,1,KAN,kan_2_grid5,"[1, 2, 1]",5,3,25,LBFGS,0,56,0.0004896912141703069,0.0005051944754086435,4.526852130889893,completed,
+special_functions,legendre_p3,P3(x)=0.5*(5*x^3-3*x),scipy_special_subset,1,MLP,mlp_16,"[1, 16, 1]",,,25,LBFGS,0,49,0.0012785227736458182,0.0013618523953482509,0.6688835620880127,completed,
+special_functions,legendre_p3,P3(x)=0.5*(5*x^3-3*x),scipy_special_subset,1,MLP,mlp_64_64,"[1, 64, 64, 1]",,,25,LBFGS,0,4353,0.0005191281088627875,0.0005345643148757517,0.9411044120788574,completed,
+special_functions,spherical_harmonic_real,"Re(Y_1^0(theta,phi))=sqrt(3/(4*pi))*cos(theta)",scipy_special_subset,2,KAN,kan_1_grid5,"[2, 1, 1]",5,3,25,LBFGS,0,42,0.00020404881797730923,0.00022060696210246533,4.091181516647339,completed,
+special_functions,spherical_harmonic_real,"Re(Y_1^0(theta,phi))=sqrt(3/(4*pi))*cos(theta)",scipy_special_subset,2,KAN,kan_2_grid5,"[2, 2, 1]",5,3,25,LBFGS,0,84,0.001032859436236322,0.0012084435438737273,3.8117563724517822,completed,
+special_functions,spherical_harmonic_real,"Re(Y_1^0(theta,phi))=sqrt(3/(4*pi))*cos(theta)",scipy_special_subset,2,MLP,mlp_16,"[2, 16, 1]",,,25,LBFGS,0,65,0.002464404096826911,0.002659797202795744,1.046501636505127,completed,
+special_functions,spherical_harmonic_real,"Re(Y_1^0(theta,phi))=sqrt(3/(4*pi))*cos(theta)",scipy_special_subset,2,MLP,mlp_64_64,"[2, 64, 64, 1]",,,25,LBFGS,0,4417,0.0017358885379508138,0.001729107229039073,1.4313066005706787,completed,

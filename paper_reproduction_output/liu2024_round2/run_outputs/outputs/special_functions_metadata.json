@@ -1,0 +1,48 @@
+{
+  "selected_functions": [
+    {
+      "name": "bessel_j0",
+      "api": "torch.special.bessel_j0",
+      "n_var": 1,
+      "formula": "J0(20*x)",
+      "formula_source": "scipy_special_subset",
+      "domain": "x in [-1, 1]",
+      "ranges": [
+        -1,
+        1
+      ]
+    },
+    {
+      "name": "legendre_p3",
+      "api": "scipy.special.eval_legendre / polynomial form",
+      "n_var": 1,
+      "formula": "P3(x)=0.5*(5*x^3-3*x)",
+      "formula_source": "scipy_special_subset",
+      "domain": "x in [-1, 1]",
+      "ranges": [
+        -1,
+        1
+      ]
+    },
+    {
+      "name": "spherical_harmonic_real",
+      "api": "scipy.special.sph_harm equivalent for Y_1^0",
+      "n_var": 2,
+      "formula": "Re(Y_1^0(theta,phi))=sqrt(3/(4*pi))*cos(theta)",
+      "formula_source": "scipy_special_subset",
+      "domain": "theta in [0, pi], phi in [0, 2*pi]",
+      "ranges": [
+        [
+          0,
+          3.141592653589793
+        ],
+        [
+          0,
+          6.283185307179586
+        ]
+      ]
+    }
+  ],
+  "scipy_version": "1.13.1",
+  "cpu_safe_steps": 25
+}

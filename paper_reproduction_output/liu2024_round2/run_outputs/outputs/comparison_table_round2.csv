@@ -1,0 +1,9 @@
+experiment,paper_claim,round1_status,round2_result,verdict
+Extended toy fitting,Figure 3.1 toy Pareto,Round 1 had 2 scaled toy functions,model=MLP; config=mlp_64_64; params=4417; test_rmse=0.0003892716194968,expanded subset
+Long grid extension,Grid extension,Round 1 had 20 steps/grid,params=87; test_rmse=0.5880388021469116; grid=20,improved CPU-safe
+Special functions,Table special functions subset,Not comparable,model=KAN; config=kan_1_grid5; params=42; test_rmse=0.0002206069621024; grid=5.0,subset comparable
+Feynman subset,Feynman_no_units subset,Not comparable,model=MLP; variant=mlp; config=mlp_32_32; params=1185; test_rmse=0.0004189384635537,subset comparable
+Poisson PDE,Simplified Poisson PDE,Not comparable,model=KAN; config=kan_3_grid5; params=126; l2_mse=0.1430155336856842; h1_mse=3.0866706371307373; grid=5.0,simplified reproduced
+Unsupervised toy,Section 4.2 relation discovery,Not comparable,model=KAN; config=kan_6_3_1_grid5; params=294; test_acc=0.7838541865348816; grid=5.0,simplified reproduced
+Knot theory,Knot application,Not comparable,not run; see not_run document,not_run documented
+Anderson localization,Physics application,Not comparable,not run; see not_run document,not_run documented

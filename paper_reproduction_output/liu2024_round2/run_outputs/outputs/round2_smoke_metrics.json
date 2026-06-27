@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "runtime_seconds": 1.063117504119873,
+  "one_unit_time_seconds": 0.9667010307312012,
+  "kan_params": 36,
+  "mlp_params": 33,
+  "kan_train_rmse": 0.611184298992157,
+  "kan_test_rmse": 1.008560061454773,
+  "mlp_train_rmse": 0.581777811050415,
+  "mlp_test_rmse": 0.9196686744689941,
+  "kan_curve_keys": [
+    "train_loss",
+    "test_loss",
+    "reg"
+  ],
+  "mlp_curve_keys": [
+    "train_loss",
+    "test_loss",
+    "reg"
+  ],
+  "feynman_expr": "(u + v)/(1 + u*v/c**2)",
+  "feynman_ranges": "[[-0.8, 0.8], [-0.8, 0.8], [1, 2]]",
+  "feynman_probe_value": 0.019607845693826675,
+  "pde_second_derivative_probe": -7.111412525177002
+}
